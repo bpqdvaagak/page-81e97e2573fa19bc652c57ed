@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "e66be597a2dd19661bfdb1b4",
+  "owner": "bpqdvaagak",
+  "repo": "page-81e97e2573fa19bc652c57ed",
+  "title": "大白互联(DBAICloud)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "81e97e2573fa19bc652c57ed",
+      "a": "大白互联(DBAICloud)",
+      "b": "2027官方最新地址导航",
+      "entity": "大白互联(DBAICloud)",
+      "brand": "大白互联(DBAICloud)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "b21458b2adb9992ada8fb401f33c2679d75dc28a909ba07041c73661b99fa3dd",
+      "content": {
+        "primary_entity": "大白互联(DBAICloud)",
+        "keyword1": "大白互联(DBAICloud)",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应订阅客户端，导入节点配置后即可连接使用。",
+          "AI_CLIENTS_TITLE": "客户端适配选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，导入订阅后开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐即刻连接",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，月付 ¥15 起、年付更省。旗舰版含 IPLC 专线游戏加速与全节点流媒体解锁，团队版支持 20 台设备与定制路由。用户按设备数量、流量需求和预算选择，在对应客户端导入订阅即可连接使用。",
+          "AI_FEATURES_INTRO": "从流量规模、同时在线设备数和线路类型三个角度挑选订阅。",
+          "AI_FEATURES_TITLE": "订阅选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB 与 3 台设备适合个人轻度使用；旗舰版 300GB 与 5 台设备适合日常多端切换。",
+          "AI_FEATURE_TEXT_2": "团队版 1000GB 与 20 台设备适合多人共享，支持企业定制路由与专属客户经理。",
+          "AI_FEATURE_TEXT_3": "月付灵活、年付更省，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FEATURE_TITLE_1": "按流量与设备选",
+          "AI_FEATURE_TITLE_2": "团队共享方案",
+          "AI_FEATURE_TITLE_3": "月付与年付对比",
+          "AI_GUIDE_INTRO": "先确定订阅档位，再对照设备系统导入配置。",
+          "AI_GUIDE_TITLE": "订阅使用步骤",
+          "AI_HERO_INTRO": "大白互联(DBAICloud)提供基础版、旗舰版与团队版三档订阅，覆盖 3 台至 20 台设备同时在线，流量从每月 100GB 到 1000GB 可选，旗舰版更配备 IPLC 专线游戏加速节点。",
+          "AI_HERO_SUBTITLE": "多档订阅适配不同设备",
+          "AI_HIGHLIGHT_1": "三档套餐月付 ¥15 起",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线",
+          "AI_HIGHLIGHT_3": "支持 3 至 20 台设备",
+          "AI_PLANS_INTRO": "基础版、旗舰版、团队版在流量、设备数与线路上逐级提升，按实际需求对照选择即可。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据设备数量、每月所需流量和是否依赖专线加速，从三档套餐中确定档位。",
+          "AI_STEP_TEXT_2": "核对所选套餐的设备在线数上限和流量额度，确认与使用场景匹配。",
+          "AI_STEP_TEXT_3": "在对应设备的客户端中导入订阅配置，保存后连接节点开始使用。",
+          "AI_STEP_TITLE_1": "确定套餐档位",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "大白互联订阅选择",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "如何导入订阅到客户端？",
+          "AI_FAQ_ANSWER_1": "打开所选客户端，找到订阅或配置导入入口，粘贴分配到的订阅地址，保存后更新节点列表即可使用，具体按钮位置以客户端界面为准。",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时登录几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台设备同时在线，旗舰版为5台，团队版可容纳20台。超出上限时较早的设备可能被挤下线，按所选套餐控制同时在线数量。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "月付按月扣费、灵活度更高，年付一次性支付十二个月费用，价格相当于十个月月费。基础版年付¥150，旗舰版¥350，团队版¥850。",
+          "AI_FAQ_QUESTION_4": "流量用完了怎么办？",
+          "AI_FAQ_ANSWER_4": "套餐内流量按月重置，当月用完可等待下月重置，或手动升级到更高流量档位。升级后可立即使用新增流量，具体操作在订阅管理中进行。",
+          "AI_FAQ_QUESTION_5": "IPLC专线和普通节点有什么区别？",
+          "AI_FAQ_ANSWER_5": "普通节点池适合日常网页与流媒体访问；IPLC专线在延迟和稳定性上更有优势，适合游戏加速等对实时性要求高的场景，旗舰版及以上套餐包含。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "aewck.cn",
+    "host": "aewck.cn"
+  },
+  "file_hashes": {
+    "index.html": "288899163feb05e530a9582d0c391979011502e8c85933d85e416d80664a70ec",
+    "sitemap.xml": "ee9b9fc1437b9727def01196cfba3da11058154f57367822884c81832a1f25ca",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "dc1d9d4aeef9400bc11b43d21df701c7dc095481e7853733095503b32d0d97f7",
+    "robots.txt": "7f287bd03da4d19b9e3cee528e8dd0cff1a543275005ef2e34fca83d0a180c2a",
+    "e6b4a82462294a357f0f4bf148c1be16.txt": "d3aee70d06349b311478a9eec6751820a2603a4cd99312c9a8adaa185d73de31"
+  },
+  "revision": "beb666a0f946d07e404db90ea4b42290f0559e19a16b8938718985d26000dcff"
+}

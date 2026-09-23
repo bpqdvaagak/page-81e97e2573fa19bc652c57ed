@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aewck.cn/sitemap.xml
